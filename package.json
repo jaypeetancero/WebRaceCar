@@ -41,5 +41,11 @@
   },
   "devDependencies": {
     "gh-pages": "^2.2.0"
+  },
+  "overrides": {
+    "cross-spawn": "^6.0.10",
+    "react-dev-utils": {
+      "cross-spawn": "^7.1.2"
+    }
   }
 }
